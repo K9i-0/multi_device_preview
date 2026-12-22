@@ -1,6 +1,6 @@
-## Unreleased
+## 1.1.2
 
-- Requires marionette_flutter 1.0.0.
+- Requires marionette_flutter 1.0.0. Use marionette_mcp 1.0.0 with it.
 
 ## 1.1.1
 
