@@ -20,7 +20,7 @@ resolution: workspace
 dependencies:
   flutter:
     sdk: flutter
-  marionette_flutter: ^0.7.0
+  marionette_flutter: ^1.0.0
   multi_device_preview: ^1.2.0
 
 dev_dependencies:

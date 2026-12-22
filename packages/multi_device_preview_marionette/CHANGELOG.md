@@ -1,3 +1,7 @@
+## Unreleased
+
+- Requires marionette_flutter 1.0.0.
+
 ## 1.1.1
 
 - README: the setup passes the devices to the controller and initializes
