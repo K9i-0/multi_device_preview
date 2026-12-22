@@ -2,19 +2,29 @@ version: 2
 
 updates:
   # The root pub workspace includes both packages and the example.
+  # multi_device_preview_marionette has to follow marionette_flutter quickly:
+  # apps cannot move to a new major until the adapter allows it. So pub is
+  # checked every weekday, marionette_flutter skips the cooldown (3 days by
+  # default) and gets its own PR, majors included. Other packages wait 7 days.
   - package-ecosystem: pub
     directory: /
     schedule:
-      interval: weekly
-      day: monday
+      interval: daily
       time: "09:00"
       timezone: Asia/Tokyo
+    cooldown:
+      default-days: 7
+      exclude: ["marionette*"]
+    assignees: [K9i-0]
     open-pull-requests-limit: 5
     commit-message:
       prefix: chore
     groups:
+      marionette:
+        patterns: ["marionette*"]
       dart-minor-and-patch:
         patterns: ["*"]
+        exclude-patterns: ["marionette*"]
         update-types: [minor, patch]
 
   - package-ecosystem: github-actions
