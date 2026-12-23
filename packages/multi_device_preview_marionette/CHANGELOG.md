@@ -1,3 +1,8 @@
+## 1.1.3
+
+- Works with marionette_flutter 1.1.0. Use marionette_mcp of the same version.
+- README: how to set up apps built with `material_ui` or `cupertino_ui`.
+
 ## 1.1.2
 
 - Requires marionette_flutter 1.0.0. Use marionette_mcp 1.0.0 with it.
