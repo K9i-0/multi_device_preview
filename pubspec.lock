@@ -295,10 +295,10 @@ packages:
     dependency: transitive
     description:
       name: marionette_flutter
-      sha256: e47659c461f683efebc7cac75159924314604c3bc9067c985751ab61d7300215
+      sha256: "89090683cd744cca708c470086750636b9f41984769ebe7aded4c628f1cf678c"
       url: "https://pub.dev"
     source: hosted
-    version: "1.0.0"
+    version: "1.1.0"
   mason_logger:
     dependency: transitive
     description:

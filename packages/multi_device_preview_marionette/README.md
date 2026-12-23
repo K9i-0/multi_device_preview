@@ -60,6 +60,13 @@ void main() {
 sizes and text scales across devices. Pass your own `MarionetteConfiguration`
 to customize it.
 
+If your app is built with `material_ui` or `cupertino_ui`, add
+[marionette_material](https://pub.dev/packages/marionette_material) or
+[marionette_cupertino](https://pub.dev/packages/marionette_cupertino) and call
+`multiDevicePreviewMarionetteConfiguration.withMaterialUi()` or
+`.withCupertinoUi()`. Without them, Marionette does not list the buttons and
+fields of those libraries as controls.
+
 ## Tips for agents
 
 - Each device screen has the key `multi_device_preview.screen.<n>`. Pass it in
